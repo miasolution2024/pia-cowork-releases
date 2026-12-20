@@ -18,7 +18,7 @@ Unblock-File -Path .\PIA-Cowork-2.2.3-win-x64.exe
 Windows must be built on Windows. Node 22, bun, Python 3.
 
 ```bash
-git clone https://github.com/alextran8320/AionUi.git && cd AionUi
+# in a checkout of the PIA Cowork app source (ask the team for access)
 bun install
 ```
 
@@ -57,7 +57,7 @@ bun run build-win:x64
 
 Quotes wrap the whole assignment — `set VAR="value"` puts them inside the value.
 Put the vars and the build in one `.bat`; a new terminal loses them.
-Without `RUSTFLAGS`, aioncore needs `VCRUNTIME140.dll` and fails to start on a clean Windows.
+Without `RUSTFLAGS`, the backend needs `VCRUNTIME140.dll` and fails to start on a clean Windows.
 
 ## Release
 
@@ -70,7 +70,7 @@ npm version 2.2.3 --no-git-tag-version   # root package.json
 Build (above), then publish on a tag matching the version:
 
 ```bash
-gh release create v2.2.3 --repo miasolution2024/mia-aionui-releases \
+gh release create v2.2.3 --repo miasolution2024/pia-cowork-releases \
   out/PIA-Cowork-2.2.3-mac-arm64.dmg out/PIA-Cowork-2.2.3-mac-arm64.zip \
   out/latest-mac.yml out/latest-arm64-mac.yml
 ```
